@@ -2,6 +2,8 @@
 
 A PowerShell console utility for turning off blue cockpit highlights in Microsoft Flight Simulator 2024. Created with the help of OpenAI Codex and tested on my own installation.
 
+![PowerShell menu showing blue highlights turned off for MSFS, a PMDG 737-800, and the iniBuilds A350](docs/console.png)
+
 ## What it changes
 
 - **Standard MSFS controls:** toggles the highlight marker in `Interactions.xml`. A `.bak` file records the state immediately before each change.
@@ -10,13 +12,12 @@ A PowerShell console utility for turning off blue cockpit highlights in Microsof
 
 ## Getting started
 
-1. Download `Toggle-MSFS2024-BlueHighlight.ps1` from the latest release.
+1. Download `Toggle-MSFS2024-BlueHighlight.ps1` from the latest release and save it in a folder of your choice.
 2. Open it in a text editor and set `$Community` to your MSFS 2024 Community folder. Set `$XmlPath` to your installation’s `Interactions.xml` if needed.
-3. Close MSFS. Run the script from an interactive Windows PowerShell 5.1 or newer console:
+3. Close MSFS, then launch the script using either method:
 
-   ```powershell
-   .\Toggle-MSFS2024-BlueHighlight.ps1
-   ```
+   - **File Explorer:** Right-click the script and select **Run with PowerShell**. On Windows 11, you may need to select **Show more options** first.
+   - **PowerShell:** Open an interactive PowerShell console in the folder where you saved the script and run `.\Toggle-MSFS2024-BlueHighlight.ps1`.
 
 4. Use **Up/Down** to select a row and **Space** to change its state immediately. **R** refreshes, **H** opens help, and **Q** quits. Restart MSFS to see the change.
 
